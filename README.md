@@ -7,6 +7,6 @@
 One line of comedy from an alarm clock after the fifth snooze. `main.py`
 writes the text to `$MAKEFUN_OUTPUT_DIR/entry.txt`:
 
-> Fifth snooze. I'm telling your 9am standup you're being held hostage by your blanket and the negotiator (coffee) hasn't arrived.
+> Snooze five. Your 5am-run shoes are by the door filing a missing-person report, and your blanket just won custody of you.
 
 Built with [make.fun](https://make.fun/?ref=wa8qfxzr).
